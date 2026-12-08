@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Saad Nafii, stagiaire en développement Full Stack à Casablanca.">
+    <meta name="author" content="Saad Nafii">
+    <title>Saad Nafii — Développeur Full Stack</title>
+    <meta name="theme-color" content="#0E0F12">
+    <meta property="og:title" content="Saad Nafii — Développeur Full Stack">
+    <meta property="og:description" content="Portfolio de Saad Nafii, stagiaire en développement Full Stack à Casablanca.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E0F12'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%23E63946'%3ESN%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Bricolage+Grotesque:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/devicon.min.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Aller au contenu</a>
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo" aria-label="Saad Nafii - Home">
+                <span class="logo-bracket">&lt;</span>
+                SN
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active" data-i18n="navHome">Accueil</a></li>
+                <li><a href="#about" data-i18n="navAbout">À propos</a></li>
+                <li><a href="#skills" data-i18n="navSkills">Compétences</a></li>
+                <li><a href="#projects" data-i18n="navProjects">Projets</a></li>
+                <li><a href="#journey" data-i18n="navJourney">Parcours</a></li>
+                <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-menu" id="lang-menu">
+                    <button class="lang-trigger" id="lang-trigger" type="button"
+                        aria-haspopup="listbox" aria-expanded="false" aria-controls="lang-list"
+                        aria-label="Langue">
+                        <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                        <span id="lang-current">FR</span>
+                        <i class="fa-solid fa-chevron-down lang-chevron" aria-hidden="true"></i>
+                    </button>
+                    <ul class="lang-list" id="lang-list" role="listbox" aria-label="Langue" hidden>
+                        <li role="option" data-lang="en" tabindex="-1"><span class="lang-code">EN</span><span class="lang-name">English</span><i class="fa-solid fa-check lang-check" aria-hidden="true"></i></li>
+                        <li role="option" data-lang="fr" tabindex="-1"><span class="lang-code">FR</span><span class="lang-name">Français</span><i class="fa-solid fa-check lang-check" aria-hidden="true"></i></li>
+                        <li role="option" data-lang="ar" tabindex="-1"><span class="lang-code">AR</span><span class="lang-name">العربية</span><i class="fa-solid fa-check lang-check" aria-hidden="true"></i></li>
+                    </ul>
+                </div>
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Activer le mode clair">
+                    <i class="fa-solid fa-sun theme-icon" aria-hidden="true"></i>
+                </button>
+                <button class="menu-toggle" id="menu-toggle" type="button"
+                    aria-label="Ouvrir le menu" aria-expanded="false"
+                    aria-controls="nav-links">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <main id="main">
+        <!-- HOME -->
+        <section class="hero section" id="home">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-label">
+                        <span class="status-dot"></span>
+                        <span data-i18n="heroLabel">STAGIAIRE EN DÉVELOPPEMENT FULL STACK</span>
+                    </span>
+                    <h1>
+                        <span data-i18n="firstName">Saad</span>
+                        <span class="text-accent" data-i18n="lastName">Nafii</span>
+                    </h1>
+                    <p class="hero-subtitle" data-i18n="heroSubtitle">
+                        Stagiaire en Développement Full Stack
+                    </p>
+                    <p class="hero-description" data-i18n="heroDescription">
+                        Étudiant en Développement Digital à l'OFPPT.
+                        Je développe progressivement mes compétences en développement web
+                        et j'aime transformer des idées en expériences numériques.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary"><span data-i18n="heroProjects">Découvrir mes projets</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                        <a href="#contact" class="btn btn-secondary" data-i18n="heroContact">
+                            Me contacter
+                        </a>
+                        <div class="cv-group" data-cv-group>
+                            <a href="#" class="btn btn-secondary cv-view" data-cv target="_blank" rel="noopener noreferrer">
+                                <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                                <span data-i18n="cvView">Voir le CV</span>
+                            </a>
+                            <a href="#" class="btn btn-secondary cv-download" data-cv download>
+                                <i class="fa-solid fa-download" aria-hidden="true"></i>
+                                <span class="sr-only" data-i18n="cvDownload">Télécharger le CV</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="#" data-social="github" aria-label="GitHub" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="#" data-social="linkedin" aria-label="LinkedIn" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" data-social="email" aria-label="Email" title="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <img src="assets/images/profile.png"
+                            alt="Photo de profil de Saad Nafii" id="profile-image">
+                        <div class="profile-placeholder" id="profile-placeholder">
+                            <i class="fa-solid fa-user" aria-hidden="true"></i>
+                            <span>YOUR PHOTO</span>
+                        </div>
+                    </div>
+
+                    <div class="image-decoration"></div>
+                </div>
+            </div>
+        </section>
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 data-i18n="aboutTitle">
+                        À propos de moi
+                    </h2>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 data-i18n="aboutHeading">
+                            Un futur développeur passionné par la création.
+                        </h3>
+                        <p data-i18n="aboutText1">
+                            Je suis stagiaire en Développement Digital à l'OFPPT,
+                            actuellement en deuxième année. Je développe progressivement
+                            mes compétences en Front End et Back End.
+                        </p>
+                        <p data-i18n="aboutText2">
+                            Mon objectif est de continuer à apprendre, réaliser des projets
+                            concrets et évoluer dans le domaine du développement Full Stack.
+                        </p>
+                    </div>
+
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <span data-i18n="detailEducation">Formation</span>
+                            <strong data-i18n="detailEducationValue">OFPPT — Développement Digital</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <span data-i18n="detailLevel">Niveau</span>
+                            <strong data-i18n="detailLevelValue">2ème année</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <span data-i18n="detailLocation">Localisation</span>
+                            <strong data-i18n="detailLocationValue">Casablanca, Maroc</strong>
+                        </div>
+
+                        <div class="detail-item">
+                            <span data-i18n="detailFocus">Domaine</span>
+                            <strong data-i18n="detailFocusValue">Développement Full Stack</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- TECHNICAL SKILLS -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 data-i18n="skillsTitle">Compétences techniques</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-category">
+                        <h3 data-i18n="frontend">Frontend</h3>
+                        <ul>
+                            <li><i class="devicon-html5-plain colored"></i><span>HTML5</span></li>
+                            <li><i class="devicon-css3-plain colored"></i><span>CSS3</span></li>
+                            <li><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></li>
+                            <li><i class="devicon-react-original colored"></i><span>React</span></li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-category">
+                        <h3 data-i18n="backend">Backend</h3>
+                        <ul>
+                            <li><i class="devicon-php-plain colored"></i><span>PHP</span></li>
+                            <li><i class="devicon-laravel-original colored"></i><span>Laravel</span></li>
+                            <li><i class="devicon-python-plain colored"></i><span>Python</span></li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-category">
+                        <h3 data-i18n="databases">Bases de données</h3>
+                        <ul>
+                            <li><i class="devicon-mysql-original colored"></i><span>MySQL</span></li>
+                            <li><i class="devicon-postgresql-plain colored"></i><span>PostgreSQL</span></li>
+                            <li><i class="fa-solid fa-database sql-icon"></i><span>SQL</span></li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-category">
+                        <h3 data-i18n="tools">Outils</h3>
+                        <ul>
+                            <li><i class="devicon-git-plain colored"></i><span>Git</span></li>
+                            <li><i class="devicon-github-original github-icon"></i><span>GitHub</span></li>
+                            <li><i class="devicon-gitlab-plain colored"></i><span>GitLab</span></li>
+                            <li><i class="devicon-jira-plain colored"></i><span>Jira</span></li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- PROJECTS -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 data-i18n="projectsTitle">Projets sélectionnés</h2>
+                </div>
+
+                <div class="projects-grid" id="projects-grid"></div>
+
+            </div>
+        </section>
+        <!-- JOURNEY -->
+        <section class="journey section" id="journey">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 data-i18n="journeyTitle">Formation et parcours</h2>
+                </div>
+
+                <div class="timeline">
+                    <!-- BACCALAUREATE -->
+                    <article class="timeline-item">
+                        <span class="timeline-date">2024 / 2025</span>
+                        <h3 data-i18n="bacTitle">Baccalauréat — Sciences Physiques</h3>
+                        <p data-i18n="bacDescription">
+                            Baccalauréat en Sciences Physiques (Science PC).
+                        </p>
+                    </article>
+
+                    <!-- OFPPT -->
+                    <article class="timeline-item">
+                        <span class="timeline-date" data-i18n="journeyDate">
+                            2025 / 2026 — En cours
+                        </span>
+                        <h3 data-i18n="trainingTitle">OFPPT — Développement Digital</h3>
+                        <p data-i18n="journeyLevel">2ème année</p>
+                        <p data-i18n="journeyDescription">
+                            Formation en développement digital et apprentissage progressif
+                            des technologies du développement web.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-heading">
+                    <h2 data-i18n="contactTitle">Travaillons ensemble</h2>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3 data-i18n="contactHeading">Restons en contact.</h3>
+                        <p data-i18n="contactDescription">
+                            Je suis ouvert aux échanges, aux collaborations
+                            et aux opportunités d'apprentissage.
+                        </p>
+                        <ul class="contact-links">
+                            <li><a href="#" data-social="email"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span data-email-label>Email</span></a></li>
+                            <li><a href="#" data-social="linkedin"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a></li>
+                            <li><a href="#" data-social="github"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a></li>
+                        </ul>
+                        <div class="cv-group" data-cv-group>
+                            <a href="#" class="btn btn-secondary cv-view" data-cv target="_blank" rel="noopener noreferrer">
+                                <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                                <span data-i18n="cvView">Voir le CV</span>
+                            </a>
+                            <a href="#" class="btn btn-secondary cv-download" data-cv download>
+                                <i class="fa-solid fa-download" aria-hidden="true"></i>
+                                <span class="sr-only" data-i18n="cvDownload">Télécharger le CV</span>
+                            </a>
+                        </div>
+                        <div class="contact-location">
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            <span data-i18n="locationText">Casablanca, Maroc</span>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+                        <div class="form-group">
+                            <label for="name" data-i18n="formName">Votre nom</label>
+                            <input type="text" id="name" name="name"
+                                placeholder="Votre nom"
+                                data-i18n-placeholder="formNamePlaceholder" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" data-i18n="formEmail">Votre email</label>
+                            <input type="email" id="email" name="email"
+                                placeholder="exemple@email.com"
+                                data-i18n-placeholder="formEmailPlaceholder" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" data-i18n="formMessage">Votre message</label>
+                            <textarea id="message" name="message" rows="5"
+                                placeholder="Écrivez votre message..."
+                                data-i18n-placeholder="formMessagePlaceholder"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" data-i18n="formSend">
+                            Préparer le message
+                        </button>
+
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">
+                <span class="logo-bracket">&lt;</span>
+                SN
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <p>
+                © <span id="current-year"></span> Saad Nafii.
+                <span data-i18n="footerRights">Tous droits réservés.</span>
+            </p>
+            <a href="#home" class="back-to-top" data-i18n="backToTop">
+                Retour en haut ↑
+            </a>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/projects.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/language.js" defer></script>
+    <script src="js/main.js" defer></script>
+
+</body>
+</html>
