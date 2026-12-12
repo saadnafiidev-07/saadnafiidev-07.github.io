@@ -14,7 +14,7 @@ const projects = [
     },
     image: "assets/images/project-1.jpg",
     technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL"],
-    github: "https://github.com/saadnafiidev-07",
+    github: "https://github.com/saadnafiidev-07/SNF",
     demo: "",
   },
 ];
