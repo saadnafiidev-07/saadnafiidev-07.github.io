@@ -17,6 +17,19 @@ const projects = [
     github: "https://github.com/saadnafiidev-07/SNF",
     demo: "",
   },
+  
+  {
+  title: "Notely",
+  description: {
+    fr: "Application de prise de notes privée : comptes sécurisés, éditeur riche avec sauvegarde automatique, catégories colorées, recherche, mode clair/sombre et interface responsive en PHP et MySQL.",
+    en: "Private note-taking app: secure accounts, rich text editor with auto-save, color-coded categories, search, light/dark mode and responsive interface built with PHP and MySQL.",
+    ar: "تطبيق ملاحظات خاص: حسابات آمنة، محرر نصوص غني مع حفظ تلقائي، فئات ملوّنة، بحث، وضع فاتح/داكن وواجهة متجاوبة باستخدام PHP وMySQL.",
+  },
+  image: "assets/images/project-2.png",
+  technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL"],
+  github: "https://github.com/saadnafiidev-07/Notely",
+  demo: "",
+},
 ];
 
 const labels = {
