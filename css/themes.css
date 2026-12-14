@@ -1,0 +1,49 @@
+/* ========== DARK THEME - CRIMSON & BLACK ========== */
+
+:root {
+    --accent: #E63946;
+    --accent-hover: #C92F3B;
+    --accent-glow: rgba(230, 57, 70, 0.15);
+
+    --bg-primary: #0E0F12;
+    --bg-secondary: #15171B;
+    --bg-tertiary: #1D1F25;
+
+    --text-primary: #EDEDEF;
+    --text-secondary: #A1A1AA;
+    --text-muted: #71717A;
+
+    --border-color: #272A31;
+    --card-bg: #15171B;
+    --header-bg: rgba(16, 17, 20, 0.88);
+
+    --shadow-color: rgba(0, 0, 0, 0.25);
+    --transition: 0.3s ease;
+
+    --container-width: 1120px;
+    --header-height: 80px;
+
+    color-scheme: dark;
+}
+
+
+/* ========== LIGHT THEME ========== */
+
+html[data-theme="light"] {
+    --bg-primary: #F5F5F6;
+    --bg-secondary: #FFFFFF;
+    --bg-tertiary: #EBEBEE;
+
+    --text-primary: #202127;
+    --text-secondary: #555560;
+    --text-muted: #777782;
+
+    --border-color: #E0E0E5;
+    --card-bg: #FFFFFF;
+    --header-bg: rgba(245, 245, 246, 0.90);
+
+    --shadow-color: rgba(0, 0, 0, 0.08);
+    --accent-glow: rgba(230, 57, 70, 0.08);
+
+    color-scheme: light;
+}
